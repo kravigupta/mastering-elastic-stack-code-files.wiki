@@ -38,6 +38,7 @@ multicast.group.port[“hibernate”]=23314
 multicast.group.address[“multi-vm”]=239.255.0.5
 multicast.group.port[“multi-vm”]=23315
 Explaining all of the properties for Liferay Portal setting is out of the scope of the book. 
+
 7.	Install Elasticsearch 1.4.0 on a node. This is the version which Liferay supports through elasticray plugin which we are going to setup in next step. You can download the plugin from - https://web.liferay.com/marketplace/-/mp/application/41044606.
 8.	Create a directory named deploy inside LIFERAY_HOME and put elasticray plugin package file inside. When Liferay is started for the first time, it creates the directory deploy automatically. Liferay keeps track of this directory for any change, in case any installable portlet, utility is dropped into this directory, Liferay will make an attempt to install that as a plugin. Liferay will use Elasticray plugin for its search engine capability. Let’s add necessary properties for elasticray.
 elasticsearch.serverIP=192.168.0.109
