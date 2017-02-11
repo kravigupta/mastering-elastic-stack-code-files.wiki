@@ -8,6 +8,7 @@ It’s a zip file and contains app server with portal war pre-deployed. It’s a
   - license/
   - readme.html
   - tomcat-7.0.42/
+
 Let’s call this directory as LIFERAY_HOME.
 3.	The data directory contains the data needed and stored by the portal. The tomcat directory contains the app server which also has pre-deployed portal software.
 4.	For local setup purpose, only this setup is sometimes enough and you can just start tomcat by running startup.sh or startup.bat script in bin directory. That will start Liferay which is suitable enough for development purpose. But that’s not what we want, is it? Let’s create a file inside LIFERAY_HOME with name portal.ext.properties. We can add advanced settings in this file. 
